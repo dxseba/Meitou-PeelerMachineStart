@@ -15,6 +15,7 @@ public sealed class PeelerMachineStartMod : IMod
     /// </summary>
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         bool clock = ClockPatch.Apply(context);
         if (!clock)
         {

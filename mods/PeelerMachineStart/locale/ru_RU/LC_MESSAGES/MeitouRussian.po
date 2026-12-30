@@ -1,0 +1,10 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "could not find a nearby Peeler Machine"
+msgstr "Не удалось найти ближайшую Пилерскую машину."
+
+msgid "your character has been placed in a Peeler Machine"
+msgstr "Ваш персонаж был помещен в Peeler Machine."
